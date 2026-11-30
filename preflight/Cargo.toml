@@ -1,0 +1,17 @@
+[package]
+name = "blu_ray_preflight"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "BluRayPreflight"
+path = "src/main.rs"
+
+[build-dependencies]
+winresource = "0.1"
+
+[dependencies]
+eframe = "0.32"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "pnm"] }
+rfd = "0.15"
+serde_json = "1"
